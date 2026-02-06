@@ -1,0 +1,6 @@
+{
+  "include": ["src", "tests", "notebooks"],
+  "extraPaths": ["src"],
+  "pythonVersion": "3.10",
+  "reportMissingImports": "warning"
+}
